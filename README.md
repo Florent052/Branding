@@ -1,14 +1,14 @@
 # Site des applications
 
 Page d'accueil et politiques de confidentialité publiques de toutes mes applications,
-publiées par GitHub Pages sur https://florent052.github.io/
+publiées par GitHub Pages sur https://florent052.github.io/Branding/
 
 | Page | URL |
 |---|---|
-| Liste des applications | https://florent052.github.io/ |
-| Politique générale | https://florent052.github.io/privacy.html |
-| SSHub — accueil | https://florent052.github.io/sshub/ |
-| SSHub — confidentialité | https://florent052.github.io/sshub/privacy.html |
+| Liste des applications | https://florent052.github.io/Branding/ |
+| Politique générale | https://florent052.github.io/Branding/privacy.html |
+| SSHub — accueil | https://florent052.github.io/Branding/sshub/ |
+| SSHub — confidentialité | https://florent052.github.io/Branding/sshub/privacy.html |
 
 ## Ajouter un projet
 
@@ -20,6 +20,6 @@ publiées par GitHub Pages sur https://florent052.github.io/
 
 ## Google Cloud Console (écran de consentement OAuth → Branding)
 
-- Page d'accueil : `https://florent052.github.io/<projet>/`
-- Règles de confidentialité : `https://florent052.github.io/<projet>/privacy.html`
+- Page d'accueil : `https://florent052.github.io/Branding/<projet>/`
+- Règles de confidentialité : `https://florent052.github.io/Branding/<projet>/privacy.html`
 - Domaine autorisé : `florent052.github.io` (le même pour tous les projets)
