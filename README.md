@@ -7,6 +7,7 @@ publiées par GitHub Pages sur https://florent052.github.io/Branding/
 |---|---|
 | Liste des applications | https://florent052.github.io/Branding/ |
 | Politique générale | https://florent052.github.io/Branding/privacy.html |
+| Conditions d'utilisation | https://florent052.github.io/Branding/terms.html |
 | SSHub — accueil | https://florent052.github.io/Branding/sshub/ |
 | SSHub — confidentialité | https://florent052.github.io/Branding/sshub/privacy.html |
 
@@ -22,4 +23,5 @@ publiées par GitHub Pages sur https://florent052.github.io/Branding/
 
 - Page d'accueil : `https://florent052.github.io/Branding/<projet>/`
 - Règles de confidentialité : `https://florent052.github.io/Branding/<projet>/privacy.html`
+- Conditions d'utilisation : `https://florent052.github.io/Branding/terms.html`
 - Domaine autorisé : `florent052.github.io` (le même pour tous les projets)
